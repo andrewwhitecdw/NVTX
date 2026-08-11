@@ -55,8 +55,8 @@ jobs:
           - runner: macos-latest
             rv: 1.77.0
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/cache@v6
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
         with:
           path: ${{ env.CARGO_CACHE_PATH }}
           key: "\
@@ -76,8 +76,8 @@ jobs:
       matrix:
         runner: [ubuntu-latest, windows-latest, macos-latest]
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/cache@v6
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
         with:
           path: ${{ env.CARGO_CACHE_PATH }}
           key: "\
@@ -96,7 +96,7 @@ jobs:
       matrix:
         runner: [ubuntu-latest, windows-latest, macos-latest]
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v4
       - run: cargo fmt --all -- --check
 
   check:
@@ -114,8 +114,8 @@ jobs:
           - name: core
             f: --no-default-features
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/cache@v6
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
         with:
           path: ${{ env.CARGO_CACHE_PATH }}
           key: "\
