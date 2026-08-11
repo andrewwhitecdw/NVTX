@@ -28,6 +28,7 @@
 #endif
 #endif
 
+#include "nvToolsExt.h"
 #include "nvToolsExtPayload.h"
 
 /**
