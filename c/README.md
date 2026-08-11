@@ -45,6 +45,7 @@ Using the NVTX C API, the following example would produce the same timeline:
 
 ```c
 #include <nvtx3/nvToolsExt.h>
+#include <unistd.h>
 
 void some_function()
 {
@@ -54,7 +55,7 @@ void some_function()
         nvtxRangePush("loop range");  // Range for iteration
 
         // Make each iteration last for one second
-        std::this_thread::sleep_for(std::chrono::seconds{1});
+        sleep(1);
 
         nvtxRangePop();  // End the inner range
     }
